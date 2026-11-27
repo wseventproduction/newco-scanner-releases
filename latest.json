@@ -1,15 +1,15 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "notes": "Signed by W Square Event Production and checked by Apple, so macOS opens it without warnings. If the app is not in your Applications folder, it tells you to move it there so updates can install. Simpler screen.",
-  "pub_date": "2026-11-26T23:24:19Z",
+  "pub_date": "2026-11-27T17:07:33Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWIxbHB6a2c3K3VOdXlTaHdCSDRub0h2Yks5ODcyeTNEV2lhelA0N1ZrbDlOczQ2Tm5Va1FGakZaRmYrdUlGWjdlMTRiZDUxbGRvSWIxOHdSZFRHYWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzM1NDQ4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CkJJcVlKaldySlcvVHA5OUJsMFVkczBZZ21iVTNORFByUVhyV3BwQ3EvQ25oUjZzZEkxUnF0Ylg4VWpRSzJ1ZEZlWUwxcmVBcS9idkVWcVNvVUxWREFRPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.2/WSquare-Music-Scanner_0.2.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWRyUFpGblRqamRZdUsxZ25SM3RQOVJMR1JkeWZNZUl3V2Q4OEU4Z1R5KzFKUGI5aURqTHdrbVZ1L1p3T0pMQ2pVUURkN00yNGFXZmtzWlVmb1dSNHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk5MjQzCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Ci82Y01kblRxelJQdFdEeitIR2VhMm1wYVlzSHhuWll2c0prdWVsRW1CZHltSFpxWnhYVXdSMWJZUmE5c3hTdVRWeHJxRzlTQkRvcXJVSmJKWm1QREJnPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.3/WSquare-Music-Scanner_0.2.3_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWIxbHB6a2c3K3VOdXlTaHdCSDRub0h2Yks5ODcyeTNEV2lhelA0N1ZrbDlOczQ2Tm5Va1FGakZaRmYrdUlGWjdlMTRiZDUxbGRvSWIxOHdSZFRHYWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzM1NDQ4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CkJJcVlKaldySlcvVHA5OUJsMFVkczBZZ21iVTNORFByUVhyV3BwQ3EvQ25oUjZzZEkxUnF0Ylg4VWpRSzJ1ZEZlWUwxcmVBcS9idkVWcVNvVUxWREFRPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.2/WSquare-Music-Scanner_0.2.2_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWRyUFpGblRqamRZdUsxZ25SM3RQOVJMR1JkeWZNZUl3V2Q4OEU4Z1R5KzFKUGI5aURqTHdrbVZ1L1p3T0pMQ2pVUURkN00yNGFXZmtzWlVmb1dSNHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk5MjQzCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Ci82Y01kblRxelJQdFdEeitIR2VhMm1wYVlzSHhuWll2c0prdWVsRW1CZHltSFpxWnhYVXdSMWJZUmE5c3hTdVRWeHJxRzlTQkRvcXJVSmJKWm1QREJnPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.3/WSquare-Music-Scanner_0.2.3_universal.app.tar.gz"
     }
   }
 }
