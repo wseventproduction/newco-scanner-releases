@@ -1,15 +1,15 @@
 {
-  "version": "0.2.12",
-  "notes": "Event crates is shorter: the TuneFab downloads folder and Write all events for this couple sit at the top, the TuneFab folder is found by itself when it is in Documents > TuneFab > YouTube Music, and the long list of songs still to get is folded away.",
-  "pub_date": "2026-12-20T02:16:54Z",
+  "version": "0.2.13",
+  "notes": "A cleaner scanner: a Weddings tab where you pick the couple and press one button, Prepare crates; a Library tab for your song count and scans; and every folder (library, TuneFab, copies, Serato) in Settings, where a change asks first. Special songs show Prepared or Download needed, and you are asked before crates are written without some of them.",
+  "pub_date": "2026-12-20T02:29:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWNJeU5qeWJ4ckZUK2VrSXNWbnZYd0h4VnhoL09IWGdKc0dGM0ZTWDRDTlRYUTVjZFh2eGkxb1FXZHNoVGJHZGROdjhFSURLZnJQTGJrT2NCT0d4MlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMyOTg3CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CkFPNHBZVXRFbURFK2IxNSs0cGtMbHBmQ1YwL3RaYVpTQjIwMkYzeVJYYm9pZDUwZXF1azBoMWRJSGZRWWYrTWJwSmcvTWF4Q3pFSE1VbmlzQTMveURRPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.12/WSquare-Music-Scanner_0.2.12_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVR1TDJrRG1wOTRmeFJYcDhRa0FFRCs1eDRxa0d5UU1XUDhiUmUydklDbkhoWXYyOXNOQ3VwZ2pVQjNrZ1hjODlUNHV0aWdnaWhRK0ZEanJBM1pnYmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMzNzU3CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CmdpdVVXQm56UlBONXdHSWJPZ1I1ZjRZZjV1RllxdUdKNHorYVJwRWVIc0VLemplelBNeTJySE9ZNGVVdFRoNE5rRHdxNVJ6SVNCR2ZFeUcyTGQ3ckFBPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.13/WSquare-Music-Scanner_0.2.13_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWNJeU5qeWJ4ckZUK2VrSXNWbnZYd0h4VnhoL09IWGdKc0dGM0ZTWDRDTlRYUTVjZFh2eGkxb1FXZHNoVGJHZGROdjhFSURLZnJQTGJrT2NCT0d4MlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMyOTg3CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CkFPNHBZVXRFbURFK2IxNSs0cGtMbHBmQ1YwL3RaYVpTQjIwMkYzeVJYYm9pZDUwZXF1azBoMWRJSGZRWWYrTWJwSmcvTWF4Q3pFSE1VbmlzQTMveURRPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.12/WSquare-Music-Scanner_0.2.12_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVR1TDJrRG1wOTRmeFJYcDhRa0FFRCs1eDRxa0d5UU1XUDhiUmUydklDbkhoWXYyOXNOQ3VwZ2pVQjNrZ1hjODlUNHV0aWdnaWhRK0ZEanJBM1pnYmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMzNzU3CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CmdpdVVXQm56UlBONXdHSWJPZ1I1ZjRZZjV1RllxdUdKNHorYVJwRWVIc0VLemplelBNeTJySE9ZNGVVdFRoNE5rRHdxNVJ6SVNCR2ZFeUcyTGQ3ckFBPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.13/WSquare-Music-Scanner_0.2.13_universal.app.tar.gz"
     }
   }
 }
