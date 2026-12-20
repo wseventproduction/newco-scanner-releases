@@ -1,15 +1,15 @@
 {
-  "version": "0.2.17",
-  "notes": "You can now tell the scanner which download is a special song: press \"Choose the file\u2026\" under Special songs and pick it. Titles written with or without a space (Radhakrishna, Radha Krishna) now match.",
-  "pub_date": "2026-12-20T04:51:38Z",
+  "version": "0.2.18",
+  "notes": "Serato 4 crates: after Prepare, press \"Open crates to drag into Serato\", select all the files and drag them onto Serato's crate list. Each becomes a crate with the couple's songs, no Lexicon needed.",
+  "pub_date": "2026-12-20T06:28:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWI4NDI1UG96UzZjL0R1ejlVc1hyM2hNVGhHZ21qdC9yaGhQcDdmS0tJUTBCSEkrQlJuN3BBRkpjRzdxd3RObTBPRkRUT0xCR2pETURYVkd0N1d2anc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQyMjY2CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Cm5VSzhsTDV3Y1R0Q3JVbjVFTmR3YnJvdTh3bmEzWHJuVzJLWisxSXAvZytaaXpIa3U5Mzk1S2VOL2ZFdWJocjBVTDZaL0Q1VUREcU1CMXJJZ1Z0QkNBPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.17/WSquare-Music-Scanner_0.2.17_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVZGc2x2WSswNXkrTGxhWTlCbDg1YW5JR0pDR2V1RHRXVGsvZ3NDTE0xMGpOVllwaTFCNjVGY09lRFZlMFlRVGF0bTVVNTRITUJnYTk2RkJnVjc2SVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ4MDU4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CnpUdVVsc0JGTmNEZEhEOG9iN0VnS3daVFl0TCthcFBOZEYxaTlmS25yVHJlNmtyK2dWbzFxajlvckI4ZTQ2Yy9Jek9GN3RoNjZEMEg0STBZeVl4UER3PT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.18/WSquare-Music-Scanner_0.2.18_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWI4NDI1UG96UzZjL0R1ejlVc1hyM2hNVGhHZ21qdC9yaGhQcDdmS0tJUTBCSEkrQlJuN3BBRkpjRzdxd3RObTBPRkRUT0xCR2pETURYVkd0N1d2anc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQyMjY2CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Cm5VSzhsTDV3Y1R0Q3JVbjVFTmR3YnJvdTh3bmEzWHJuVzJLWisxSXAvZytaaXpIa3U5Mzk1S2VOL2ZFdWJocjBVTDZaL0Q1VUREcU1CMXJJZ1Z0QkNBPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.17/WSquare-Music-Scanner_0.2.17_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVZGc2x2WSswNXkrTGxhWTlCbDg1YW5JR0pDR2V1RHRXVGsvZ3NDTE0xMGpOVllwaTFCNjVGY09lRFZlMFlRVGF0bTVVNTRITUJnYTk2RkJnVjc2SVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ4MDU4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CnpUdVVsc0JGTmNEZEhEOG9iN0VnS3daVFl0TCthcFBOZEYxaTlmS25yVHJlNmtyK2dWbzFxajlvckI4ZTQ2Yy9Jek9GN3RoNjZEMEg0STBZeVl4UER3PT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.18/WSquare-Music-Scanner_0.2.18_universal.app.tar.gz"
     }
   }
 }
