@@ -1,15 +1,15 @@
 {
-  "version": "0.2.8",
-  "notes": "Special moment songs: makes new copies of a couple's entrance, exit and other moment songs from your TuneFab downloads, with cue 1 at the couple's start, cue 6 at the stop and a comment, and puts them in the couple's crates. Your library and downloads are never changed.",
-  "pub_date": "2026-12-19T23:49:24Z",
+  "version": "0.2.9",
+  "notes": "Special moment songs: the YouTube Music link for TuneFab is now in newco under Export playlists, Special tab. The scanner's steps say so.",
+  "pub_date": "2026-12-20T00:12:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVEyam9HTk9MY1V1Nkxob2lQY0RrUHRBTkw0eGZpbmhzekZBc2R2MHlMQlQ0cTdIdkhwRXRkNFhoc3B5enkzVVhpMk5YU0d0VWFuL1BsVUtmOHZUdFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI0MTQyCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Cnl4SXIwVS9abGRjN3I0N00wL3JiV3BsVjlEZTVSU1VjV0JBRnBFMFJvNllSNWpIOFY3M3g1MDllNFJoQ1ZlU0tyWWdWb2tObDU0YTNGb0FJbVF0RUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.8/WSquare-Music-Scanner_0.2.8_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWJ3cGdaR3FObDQyRXIxK1J4MzltN2dNcXp1dThYaEhUT20xdVhYYWxaOFFIMW9hYXlMd1BwcXpYb2xIVmlTeW9Id0RWNHF6TWl4aUdyZGFzWVBaWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI1NTM1CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Cm5jcFhRRlpZSURIY1ZTU1lxM3lKdHRQN1JxaCs4ajN2YXRNMWJLNDM3MW0xUjgwbU9OSDBJTTlFWHZLV2NmbXhXcy9ESzR1ZUdqeFkyWDdza3RzSkJnPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.9/WSquare-Music-Scanner_0.2.9_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVEyam9HTk9MY1V1Nkxob2lQY0RrUHRBTkw0eGZpbmhzekZBc2R2MHlMQlQ0cTdIdkhwRXRkNFhoc3B5enkzVVhpMk5YU0d0VWFuL1BsVUtmOHZUdFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI0MTQyCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Cnl4SXIwVS9abGRjN3I0N00wL3JiV3BsVjlEZTVSU1VjV0JBRnBFMFJvNllSNWpIOFY3M3g1MDllNFJoQ1ZlU0tyWWdWb2tObDU0YTNGb0FJbVF0RUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.8/WSquare-Music-Scanner_0.2.8_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcWJ3cGdaR3FObDQyRXIxK1J4MzltN2dNcXp1dThYaEhUT20xdVhYYWxaOFFIMW9hYXlMd1BwcXpYb2xIVmlTeW9Id0RWNHF6TWl4aUdyZGFzWVBaWncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzI1NTM1CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6Cm5jcFhRRlpZSURIY1ZTU1lxM3lKdHRQN1JxaCs4ajN2YXRNMWJLNDM3MW0xUjgwbU9OSDBJTTlFWHZLV2NmbXhXcy9ESzR1ZUdqeFkyWDdza3RzSkJnPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.9/WSquare-Music-Scanner_0.2.9_universal.app.tar.gz"
     }
   }
 }
