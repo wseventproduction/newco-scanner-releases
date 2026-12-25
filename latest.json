@@ -1,15 +1,15 @@
 {
-  "version": "0.2.19",
-  "notes": "Clearer Serato wording: the result card now fits Serato 4, 5 and newer. If the couple's crates don't show up in Serato, press \"Open crates to drag into Serato\", select all the files and drag them onto Serato's crate list.",
-  "pub_date": "2026-12-21T05:06:46Z",
+  "version": "0.2.20",
+  "notes": "Video versions now count as songs: MP4 and M4V files (like BPM Supreme intro videos) are read by Scan and show up in Prep. Songs that are only in iCloud, or in a type the scanner can't read, are now named after each scan instead of being skipped quietly. Missing a song in Prep? Drag it onto the Library tab to see why.",
+  "pub_date": "2026-12-25T16:57:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVFId0Z3Qk9KbTNKc1NSRlVmeTdCQUJ4ek1OL2hqWG16NlhZWm5vT05Wek14ZjJ6cUgvMVBObVZYclA2Vm9ST0lIUFVzLzQ0WEp2bkhRNHU4eWdhL2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI5NTY1CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CmJ0U0hMVGVrUjVzcHhHQUpJSk5hdjQ0TjNwTDFuZzg1NWtKbFU4T2NUV21aS1o0NVZnVnZNdDNyY1JCQnM1MWxEbTlWOVcvSndMMldPL05aQ1gvNUF3PT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.19/WSquare-Music-Scanner_0.2.19_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVoxL1QzZ3Q5NHdXOTlzUm5kZlF3dThFKzNySGhXVGlsNzJLYi9TUG45WSs4cmkyQzdHK0I2UXFkWmFHa1I3SEY0U251UGt4Wk5SM3FDSHhIUmVlZHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3ODAwCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6ClZpQkcxOTFITERQVW9pdU53M1Z3VWNFWnJwRVhDaTJuazdZZlZJUVk0aTVDdlBwSERHQ3JmTzNYVkxOZkZpMERrTTl0NnhydFVuMS9tT0RwNkdRbEFRPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.20/WSquare-Music-Scanner_0.2.20_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVFId0Z3Qk9KbTNKc1NSRlVmeTdCQUJ4ek1OL2hqWG16NlhZWm5vT05Wek14ZjJ6cUgvMVBObVZYclA2Vm9ST0lIUFVzLzQ0WEp2bkhRNHU4eWdhL2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI5NTY1CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CmJ0U0hMVGVrUjVzcHhHQUpJSk5hdjQ0TjNwTDFuZzg1NWtKbFU4T2NUV21aS1o0NVZnVnZNdDNyY1JCQnM1MWxEbTlWOVcvSndMMldPL05aQ1gvNUF3PT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.19/WSquare-Music-Scanner_0.2.19_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVoxL1QzZ3Q5NHdXOTlzUm5kZlF3dThFKzNySGhXVGlsNzJLYi9TUG45WSs4cmkyQzdHK0I2UXFkWmFHa1I3SEY0U251UGt4Wk5SM3FDSHhIUmVlZHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3ODAwCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6ClZpQkcxOTFITERQVW9pdU53M1Z3VWNFWnJwRVhDaTJuazdZZlZJUVk0aTVDdlBwSERHQ3JmTzNYVkxOZkZpMERrTTl0NnhydFVuMS9tT0RwNkdRbEFRPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.20/WSquare-Music-Scanner_0.2.20_universal.app.tar.gz"
     }
   }
 }
