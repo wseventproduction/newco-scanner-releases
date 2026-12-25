@@ -1,15 +1,15 @@
 {
-  "version": "0.2.21",
-  "notes": "The scanner now looks for new music by itself when it opens and every hour while it stays open, so new downloads show up on Timeline & music without pressing Scan.",
-  "pub_date": "2026-12-25T17:39:21Z",
+  "version": "0.2.22",
+  "notes": "The hourly check for new music now waits while Serato is open, so it never runs during a gig.",
+  "pub_date": "2026-12-25T17:50:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVJFdkNicmV5eVNKZVY3QTdQUHVmeHI1NnVsVy9SaUJPTi90aXNFbjBTNzc5bE1vRERLcjlXSFR6UjFsMGZiVGIzbFUxcG5xVHJBd2hEdm5Yd2dqdFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwMzA4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CjVzN3FzR3JuQmEraEVkSk14MzExMGlkTFFmSkpLdWxwaVNMNGpoZ1BDaDFiT3ZrRzdTZDVab3Bkc1AvR0Jkc1JyUjJTMWh1OWF2UW9YYXg2ZGRoOUNnPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.21/WSquare-Music-Scanner_0.2.21_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVhNNlJnRkhrdU9GWW91Z3lpRVhEZDNSQ0hYWWdhcHM0bThtNUpEYzRnZENCb3lMUHBGZG5pZHBBYzAyY0ZOTGRPeGoxSVdoL2VmdFcyYUVRbFBJM3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwOTQ4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CnB3U0NpQlVpZUtXRGlHNHlqalY3cTZtRFlrUGwzOTJnRUhGS3dpcWJ2alRvcWxOZDZvUlBBZkhTNDMvVGtMOEJta1FLVWM4YzFXT3BwdG9jekkvVURBPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.22/WSquare-Music-Scanner_0.2.22_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVJFdkNicmV5eVNKZVY3QTdQUHVmeHI1NnVsVy9SaUJPTi90aXNFbjBTNzc5bE1vRERLcjlXSFR6UjFsMGZiVGIzbFUxcG5xVHJBd2hEdm5Yd2dqdFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwMzA4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CjVzN3FzR3JuQmEraEVkSk14MzExMGlkTFFmSkpLdWxwaVNMNGpoZ1BDaDFiT3ZrRzdTZDVab3Bkc1AvR0Jkc1JyUjJTMWh1OWF2UW9YYXg2ZGRoOUNnPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.21/WSquare-Music-Scanner_0.2.21_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVhNNlJnRkhrdU9GWW91Z3lpRVhEZDNSQ0hYWWdhcHM0bThtNUpEYzRnZENCb3lMUHBGZG5pZHBBYzAyY0ZOTGRPeGoxSVdoL2VmdFcyYUVRbFBJM3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwOTQ4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CnB3U0NpQlVpZUtXRGlHNHlqalY3cTZtRFlrUGwzOTJnRUhGS3dpcWJ2alRvcWxOZDZvUlBBZkhTNDMvVGtMOEJta1FLVWM4YzFXT3BwdG9jekkvVURBPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.22/WSquare-Music-Scanner_0.2.22_universal.app.tar.gz"
     }
   }
 }
