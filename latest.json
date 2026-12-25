@@ -1,15 +1,15 @@
 {
-  "version": "0.2.20",
-  "notes": "Video versions now count as songs: MP4 and M4V files (like BPM Supreme intro videos) are read by Scan and show up in Prep. Songs that are only in iCloud, or in a type the scanner can't read, are now named after each scan instead of being skipped quietly. Missing a song in Prep? Drag it onto the Library tab to see why.",
-  "pub_date": "2026-12-25T16:57:25Z",
+  "version": "0.2.21",
+  "notes": "The scanner now looks for new music by itself when it opens and every hour while it stays open, so new downloads show up on Timeline & music without pressing Scan.",
+  "pub_date": "2026-12-25T17:39:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVoxL1QzZ3Q5NHdXOTlzUm5kZlF3dThFKzNySGhXVGlsNzJLYi9TUG45WSs4cmkyQzdHK0I2UXFkWmFHa1I3SEY0U251UGt4Wk5SM3FDSHhIUmVlZHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3ODAwCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6ClZpQkcxOTFITERQVW9pdU53M1Z3VWNFWnJwRVhDaTJuazdZZlZJUVk0aTVDdlBwSERHQ3JmTzNYVkxOZkZpMERrTTl0NnhydFVuMS9tT0RwNkdRbEFRPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.20/WSquare-Music-Scanner_0.2.20_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVJFdkNicmV5eVNKZVY3QTdQUHVmeHI1NnVsVy9SaUJPTi90aXNFbjBTNzc5bE1vRERLcjlXSFR6UjFsMGZiVGIzbFUxcG5xVHJBd2hEdm5Yd2dqdFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwMzA4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CjVzN3FzR3JuQmEraEVkSk14MzExMGlkTFFmSkpLdWxwaVNMNGpoZ1BDaDFiT3ZrRzdTZDVab3Bkc1AvR0Jkc1JyUjJTMWh1OWF2UW9YYXg2ZGRoOUNnPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.21/WSquare-Music-Scanner_0.2.21_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVoxL1QzZ3Q5NHdXOTlzUm5kZlF3dThFKzNySGhXVGlsNzJLYi9TUG45WSs4cmkyQzdHK0I2UXFkWmFHa1I3SEY0U251UGt4Wk5SM3FDSHhIUmVlZHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3ODAwCWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6ClZpQkcxOTFITERQVW9pdU53M1Z3VWNFWnJwRVhDaTJuazdZZlZJUVk0aTVDdlBwSERHQ3JmTzNYVkxOZkZpMERrTTl0NnhydFVuMS9tT0RwNkdRbEFRPT0K",
-      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.20/WSquare-Music-Scanner_0.2.20_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMXBKUlFlN25VcVJFdkNicmV5eVNKZVY3QTdQUHVmeHI1NnVsVy9SaUJPTi90aXNFbjBTNzc5bE1vRERLcjlXSFR6UjFsMGZiVGIzbFUxcG5xVHJBd2hEdm5Yd2dqdFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwMzA4CWZpbGU6VyBTcXVhcmUgTXVzaWMgU2Nhbm5lci5hcHAudGFyLmd6CjVzN3FzR3JuQmEraEVkSk14MzExMGlkTFFmSkpLdWxwaVNMNGpoZ1BDaDFiT3ZrRzdTZDVab3Bkc1AvR0Jkc1JyUjJTMWh1OWF2UW9YYXg2ZGRoOUNnPT0K",
+      "url": "https://raw.githubusercontent.com/wseventproduction/newco-scanner-releases/main/releases/0.2.21/WSquare-Music-Scanner_0.2.21_universal.app.tar.gz"
     }
   }
 }
